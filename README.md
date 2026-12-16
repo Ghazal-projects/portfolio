@@ -401,11 +401,15 @@
     /* Tabs under the profile picture: each one shows only its own panel on the right. */
     html.tabs-on .tab-panel{display:none;}
     html.tabs-on .tab-panel.on{display:block;}
-    #tabNav{display:flex;flex-direction:column;gap:3px;margin:18px 0 12px;}
-    #tabNav a{display:block;padding:7px 12px;border-radius:5px;color:#001f3f;font-weight:600;font-size:14px;text-decoration:none;border:1px solid transparent;transition:background .2s ease;}
-    #tabNav a:hover{background:#f4f6f9;border-color:rgba(0,31,63,0.15);}
-    #tabNav a.on{background:#001f3f;color:#fff;}
-    @media (max-width:960px){#tabNav{flex-direction:row;flex-wrap:wrap;justify-content:center;}#tabNav a{padding:6px 10px;}}
+    #tabNav{position:relative;z-index:20;display:flex;flex-direction:column;gap:6px;margin:20px 0 16px;width:220px;}
+    #tabNav a{display:block;box-sizing:border-box;width:100%;padding:9px 14px;border-radius:6px;border:1px solid rgba(0,31,63,0.18);background:#fff;color:#001f3f !important;font-weight:600;font-size:14px;line-height:1.3;text-decoration:none !important;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease,transform .15s ease;}
+    #tabNav a:hover,#tabNav a:focus-visible{background:#001f3f;color:#fff !important;border-color:#001f3f;transform:translateX(3px);outline:none;}
+    #tabNav a.on{background:#001f3f;color:#fff !important;border-color:#001f3f;}
+    /* The theme pins "This project is maintained by..." to the bottom of the left column, where it
+       covered the tabs. It now sits at the end of the content instead. */
+    footer{position:static !important;float:none !important;width:auto !important;bottom:auto !important;margin:48px 0 0;padding-top:12px;border-top:1px solid #e5e5e5;font-size:12px;color:#888;}
+    @media (min-width:961px){header{max-height:calc(100vh - 60px);overflow-y:auto;}}
+    @media (max-width:960px){#tabNav{flex-direction:row;flex-wrap:wrap;justify-content:center;width:auto;}#tabNav a{width:auto;padding:7px 12px;}#tabNav a:hover{transform:none;}}
   </style>
   <script>
     (function () {
@@ -446,6 +450,8 @@
         if (logo) logo.insertAdjacentElement('afterend', nav);
         else if (header) header.appendChild(nav);
         else document.body.insertBefore(nav, document.body.firstChild);
+        var footer = document.querySelector('footer'), section = document.querySelector('section');
+        if (footer && section) section.appendChild(footer);
         show(fromHash(), false);
         window.scrollTo(0, 0);
       });
