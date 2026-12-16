@@ -5,7 +5,7 @@
       <div style="font-size:20px;font-weight:600;color:#001f3f;margin-bottom:8px;">On the academic job market, 2026–27</div>
       <div style="font-size:16px;line-height:1.5;">Seeking tenure-track faculty and postdoctoral positions</div>
       <div style="margin-top:16px;">
-        <a href="research.html" style="display:inline-block;margin:0 4px;padding:6px 14px;border-radius:5px;background:#001f3f;color:#fff;font-size:14px;font-weight:600;text-decoration:none;">Research</a>
+        <a href="#research" style="display:inline-block;margin:0 4px;padding:6px 14px;border-radius:5px;background:#001f3f;color:#fff;font-size:14px;font-weight:600;text-decoration:none;">Research</a>
         <a href="assets/Ghazal_Abdollahi_CV.pdf" style="display:inline-block;margin:0 4px;padding:5px 14px;border-radius:5px;border:1px solid #001f3f;color:#001f3f;font-size:14px;font-weight:600;text-decoration:none;">Short CV</a>
       </div>
     </div>
@@ -397,14 +397,72 @@
       });
     })();
   </script>
+  <style>
+    /* Tabs under the profile picture: each one shows only its own panel on the right. */
+    html.tabs-on .tab-panel{display:none;}
+    html.tabs-on .tab-panel.on{display:block;}
+    #tabNav{display:flex;flex-direction:column;gap:3px;margin:18px 0 12px;}
+    #tabNav a{display:block;padding:7px 12px;border-radius:5px;color:#001f3f;font-weight:600;font-size:14px;text-decoration:none;border:1px solid transparent;transition:background .2s ease;}
+    #tabNav a:hover{background:#f4f6f9;border-color:rgba(0,31,63,0.15);}
+    #tabNav a.on{background:#001f3f;color:#fff;}
+    @media (max-width:960px){#tabNav{flex-direction:row;flex-wrap:wrap;justify-content:center;}#tabNav a{padding:6px 10px;}}
+  </style>
+  <script>
+    (function () {
+      document.documentElement.classList.add('tabs-on');
+      var TABS = [['about', 'About'], ['research', 'Research'], ['papers', 'Publications'], ['teaching', 'Teaching'],
+                  ['cv', 'Education & Experience'], ['conferences', 'Conferences'], ['life', 'Beyond Research']];
+      function show(name, scroll) {
+        var found = false;
+        TABS.forEach(function (t) {
+          var panel = document.getElementById('tab-' + t[0]);
+          var on = t[0] === name;
+          if (panel) panel.classList.toggle('on', on);
+          if (on && panel) found = true;
+        });
+        if (!found) return show('about', scroll);
+        var links = document.querySelectorAll('#tabNav a');
+        for (var i = 0; i < links.length; i++) links[i].classList.toggle('on', links[i].getAttribute('data-tab') === name);
+        if (scroll) {
+          var section = document.querySelector('section');
+          var top = window.innerWidth <= 960 && section ? section.getBoundingClientRect().top + window.pageYOffset - 10 : 0;
+          window.scrollTo(0, top);
+        }
+      }
+      function fromHash() { return (location.hash || '#about').slice(1); }
+      document.addEventListener('DOMContentLoaded', function () {
+        var nav = document.createElement('nav');
+        nav.id = 'tabNav';
+        nav.setAttribute('aria-label', 'Sections');
+        TABS.forEach(function (t) {
+          var a = document.createElement('a');
+          a.href = '#' + t[0];
+          a.textContent = t[1];
+          a.setAttribute('data-tab', t[0]);
+          nav.appendChild(a);
+        });
+        var header = document.querySelector('header');
+        var logo = header && header.querySelector('img');
+        if (logo) logo.insertAdjacentElement('afterend', nav);
+        else if (header) header.appendChild(nav);
+        else document.body.insertBefore(nav, document.body.firstChild);
+        show(fromHash(), false);
+        window.scrollTo(0, 0);
+      });
+      window.addEventListener('hashchange', function () {
+        if (window.closeNotif && location.hash === '#research') window.closeNotif();
+        show(fromHash(), true);
+      });
+    })();
+  </script>
 </body>
+<div class="tab-panel" id="tab-about" markdown="1">
+
 # PhD Candidate in Computer Science
 [University of Utah](https://www.utah.edu/) | [Flux Research Group](https://www.flux.utah.edu/)
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=d8byHrIAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghazal-abdollahi-b3206a2a9/)
-
-
 
 ## About
 
@@ -415,7 +473,7 @@ I'm a PhD candidate at the [Kahlert School of Computing](https://www.cs.utah.edu
   Seeking tenure-track faculty and postdoctoral positions.
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;">
-  <a href="research.html" style="display:inline-block;padding:8px 16px;border-radius:5px;background:#001f3f;color:#fff;font-weight:600;text-decoration:none;">Research Overview →</a>
+  <a href="#research" style="display:inline-block;padding:8px 16px;border-radius:5px;background:#001f3f;color:#fff;font-weight:600;text-decoration:none;">Research Overview →</a>
   <a href="assets/Ghazal_Abdollahi_CV.pdf" style="display:inline-block;padding:7px 16px;border-radius:5px;border:1px solid #001f3f;color:#001f3f;font-weight:600;text-decoration:none;">Short CV (PDF)</a>
 </div>
 
@@ -433,7 +491,24 @@ I'm open to research collaborations in my research areas. Feel free to reach out
 
 **Status:** seeking tenure-track faculty and postdoctoral positions.
 
--------------------------------------------------
+</div>
+
+<div class="tab-panel" id="tab-research" markdown="1">
+
+## 🧭 Research Overview
+
+Most computing systems learn that something has happened only after it has happened. A container has gone cold. A link is congested. An attacker is already inside. Yet each of these builds momentum before it lands, and the data a system already produces usually carries traces of that momentum. My research starts from one question: can a system notice what is forming early enough to act on it, and do so in a way a person can follow?
+
+The field has good answers to each half of that question, but rarely to both at once. Simple reactive rules are easy to trust, and they act late. Forecasting and learned policies act earlier, and often hide the reasoning behind their decisions. I work on the layer in between, and that is what O→S→C describes. Between what a system observes and what it does, I place an explicit signal: structure that is readable in data the system already emits, comes with a stated confidence, and maps onto an action an operator can inspect and audit.
+
+I have built this layer in three areas that rarely cite one another. In **serverless computing**, WarmFlex reads how long a function runs and how soon it is likely to be called again, and keeps cold starts and idle containers steady together with rules that can be read line by line. In **data center networking**, my earlier work on flow scheduling (FMap, and flow-aware forwarding in SDN data centers) showed me that the real constraint sits before a flow can even be classified, so Combo forecasts how many large flows are coming before any single one reveals itself. In **network security**, NOD looks at attacker populations in SSH logs instead of single events, EPIC treats disagreement between independently trained learners as an early sign that a campaign is changing, Graspic follows how an attack pattern gathers momentum from its first day to its last, so that a defender agent knows when it may act alone, and Vertex asks how a firewall can stay resilient once an attacker adapts to being detected.
+
+Two things surprised me along the way. The first is that the signals that mattered took similar shapes in all three areas, even though the three communities share little vocabulary. That suggests the signal itself, more than any one system, is the thing worth studying. The second came from Combo: pushing a proactive idea as far as it would go, I ran into what I call the reactive wall, a point where the method simply stops helping. I reported it as a negative result, and mapping where an approach ends taught me more than the cases where it worked. I try to stay with a result until I understand what it actually is, including when it is not what I hoped for.
+
+Looking ahead, two questions give my work its direction. One is transfer: if useful signals are shared across domains, a signal layer proven in one should carry to another with a loss that can be measured, so that how early a system can act becomes something we compute, not something we demonstrate case by case. The other is autonomy that knows its own limits: as systems and AI agents take on more decisions, they should judge the quality of their own perception, act while it holds, and hand the decision back when it does not. Two summer internships at the [AMANDA Lab](https://amanda.ece.utah.edu/people/) with [Prof. Massood Tabib-Azar](https://profiles.faculty.utah.edu/u0640514), where I ran machine-learning models on a very small chip inside a wearable biosensor, showed me that this kind of reasoning also has to fit where the decision is made.
+
+What draws me most is pattern: the way structure emerges in data before the event it foreshadows. I find that interesting wherever it appears, and I am open to exploring it in new areas and with collaborators from any field.
+
 ## 💡 What My Papers Have Taught Me
 
 - **Serverless:** cold starts and idle containers are one problem, not two. Reading how long a function runs and how soon it will be called again lets a platform steady both at once, with rules an operator can read line by line.
@@ -443,7 +518,10 @@ I'm open to research collaborations in my research areas. Feel free to reach out
 
 The bigger picture is in the [Research Overview](research.md).
 
--------------------------------------------------
+</div>
+
+<div class="tab-panel" id="tab-papers" markdown="1">
+
 ## 📄 Publications
 
 - **Graspic: Grasping the Momentum of Forming SSH Attack Phenotypes Toward Agentic Defense** — AIDC Workshop, ACSAC 2026
@@ -458,21 +536,9 @@ The bigger picture is in the [Research Overview](research.md).
 
 Published papers are also on [Google Scholar](https://scholar.google.com/citations?hl=en&user=d8byHrIAAAAJ).
 
--------------------------------------------------
-## 🎓 Education
+</div>
 
-- **Ph.D. candidate in Computer Science**, University of Utah, Salt Lake City, UT (Fall 2022 – present). Kahlert School of Computing, Flux Research Group. Advisor: [Prof. Robert Ricci](https://ricci.io).
-- **M.Sc. in Information Technology Engineering – Computer Networks**, Salman Institute of Higher Education, Mashhad, Iran
-- **B.Sc. in Information Technology Engineering**, Payame Noor University, Iran
-
-## 🏅 Grants & Awards
-
-- **N2Women Travel Grant**, ACM MobiCom 2026, Austin, TX
-- **Conference Travel Grants**: ACM RecSys 2026, USENIX PEPR '26, NSDI 2025, KubeCon 2024, and ACM CCS 2024
-
-## 🔬 Experience
-
-- **ML-based Biomedical Detection Intern**, ECE Department, University of Utah (Summer 2024, Summer 2026). Supervisor: [Prof. Massood Tabib-Azar](https://profiles.faculty.utah.edu/u0640514), [AMANDA Lab](https://amanda.ece.utah.edu/people/). I built machine-learning classification for a wearable THC biosensor and brought the model onto a small, resource-limited microcontroller so that it runs on the device itself.
+<div class="tab-panel" id="tab-teaching" markdown="1">
 
 ## 🧑‍🏫 Teaching
 
@@ -504,6 +570,25 @@ What the semester taught me: a question teaches more than an answer; students sh
 
 **Courses I would love to teach:** Data Mining, Machine Learning, Advanced Artificial Intelligence, Network Security, and Computer Networks. I would also like to build a project-based course in which students collect their own data and defend what it can and cannot support.
 
+</div>
+
+<div class="tab-panel" id="tab-cv" markdown="1">
+
+## 🎓 Education
+
+- **Ph.D. candidate in Computer Science**, University of Utah, Salt Lake City, UT (Fall 2022 – present). Kahlert School of Computing, Flux Research Group. Advisor: [Prof. Robert Ricci](https://ricci.io).
+- **M.Sc. in Information Technology Engineering – Computer Networks**, Salman Institute of Higher Education, Mashhad, Iran
+- **B.Sc. in Information Technology Engineering**, Payame Noor University, Iran
+
+## 🔬 Experience
+
+- **ML-based Biomedical Detection Intern**, ECE Department, University of Utah (Summer 2024, Summer 2026). Supervisor: [Prof. Massood Tabib-Azar](https://profiles.faculty.utah.edu/u0640514), [AMANDA Lab](https://amanda.ece.utah.edu/people/). I built machine-learning classification for a wearable THC biosensor and brought the model onto a small, resource-limited microcontroller so that it runs on the device itself.
+
+## 🏅 Grants & Awards
+
+- **N2Women Travel Grant**, ACM MobiCom 2026, Austin, TX
+- **Conference Travel Grants**: ACM RecSys 2026, USENIX PEPR '26, NSDI 2025, KubeCon 2024, and ACM CCS 2024
+
 ## 🤝 Service
 
 - **Volunteer Reviewer**: IEEE Transactions on Network and Service Management
@@ -513,7 +598,14 @@ What the semester taught me: a question teaches more than an answer; students sh
 - **Student Volunteer**: PMAPS 2026, Salt Lake City, UT
 - **Seminar Presenter**: [CS 7934 – Computer Systems Seminar](https://www.eng.utah.edu/csl-sem/), University of Utah (2023–2026), on serverless computing, SmartNICs, network alerts, and firewall management
 
--------------------------------------------------
+## 🛠 Key Skills
+
+Cloud and serverless computing · container orchestration · cold-start and idle-resource optimization · data center networking · software-defined networking (SDN) · flow scheduling and forwarding · AI/ML for networking and security · interpretable/explainable AI · anomaly and intrusion detection · attacker behavior and security log analysis · workload characterization · embedded and edge machine learning
+
+</div>
+
+<div class="tab-panel" id="tab-conferences" markdown="1">
+
 ## 🌐 Conferences & Workshops
 
 Conferences, workshops, and summits I have **presented/attended** at:
@@ -535,12 +627,10 @@ Conferences, workshops, and summits I have **presented/attended** at:
 - **ACM CCS 2024** — Salt Lake City, UT, USA  
 - **ML & Big Data HPC Workshop** — INSCC, University of Utah, USA
 
--------------------------------------------------
-## 🛠 Key Skills
+</div>
 
-Cloud and serverless computing · container orchestration · cold-start and idle-resource optimization · data center networking · software-defined networking (SDN) · flow scheduling and forwarding · AI/ML for networking and security · interpretable/explainable AI · anomaly and intrusion detection · attacker behavior and security log analysis · workload characterization · embedded and edge machine learning
+<div class="tab-panel" id="tab-life" markdown="1">
 
--------------------------------------------------
 ## 🎣 A Quote I Keep Close
 
 I love how this quote makes sense in my research process:
@@ -553,25 +643,21 @@ I love how this quote makes sense in my research process:
   bring them in. Intuition is the intellect and emotions swimming
   together." — David Lynch
 
--------------------------------------------------
 ## 📍 Salt Lake City, Utah, USA
 
 Salt Lake City is a quiet mountain city surrounded by peaceful scenery and genuinely nice people. You’re only minutes to hours from spectacular landscapes; national parks like [Yellowstone](https://www.nps.gov/yell/index.htm) (not in Utah, but much closer from here), lakes such as Mirror Lake and Silver Lake, and many outdoor trails. It’s an ideal place for a PhD student who wants to live close to nature and far from the hustle and bustle of a crowded city.
 
-
 ## 📸 Gallery
+
 Here are photos I took during my visit to Yellowstone in Spring 2025:
 [Yellowstone — Spring 2025](gallery.html)
-
--------------------------------------------------
 
 ## 🧘 Outside of Research
 
 Yoga and meditation are how I reset. I practice regularly at CorePower Yoga, where Core Restore is my favorite class, and I love a good sound bath. They keep me grounded, and they remind me that clarity comes from stillness as much as from effort.
 
--------------------------------------------------
-
 ## 📖🎧 Recent favorite Books & Podcasts
+
 - **[The Let Them Theory — Mel Robbins](https://www.melrobbins.com/book/the-let-them-theory/)**  
   _A practical lens on agency, focus, and action in complex work and life._
 
@@ -584,4 +670,5 @@ Yoga and meditation are how I reset. I practice regularly at CorePower Yoga, whe
 - **[Being the Best (Behtarin Boodan) – Masoud Malekyari](https://ketabrah.com/book/60237)**  
   _A little flute loses its notes and creates a new song. Great work is not made from perfect conditions, but from turning limits into new strengths._
 
--------------------------------------------------
+</div>
+
