@@ -408,6 +408,10 @@
     /* The theme pins "This project is maintained by..." to the bottom of the left column, where it
        covered the tabs. It now sits at the end of the content instead. */
     footer{position:static !important;float:none !important;width:auto !important;bottom:auto !important;margin:48px 0 0;padding-top:12px;border-top:1px solid #e5e5e5;font-size:12px;color:#888;}
+    /* Hide the theme's "View the Project on GitHub" link. */
+    header p.view{display:none !important;}
+    /* Hide "This project is maintained by ..." (it links to the GitHub profile). */
+    footer p:first-child{display:none !important;}
     @media (min-width:961px){header{max-height:calc(100vh - 60px);overflow-y:auto;}}
     @media (max-width:960px){#tabNav{flex-direction:row;flex-wrap:wrap;justify-content:center;width:auto;}#tabNav a{width:auto;padding:7px 12px;}#tabNav a:hover{transform:none;}}
   </style>
