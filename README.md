@@ -498,11 +498,11 @@ I was one of five TAs for a class of 224 seniors. Before the semester began, I r
 - **Sponsor projects:** when data-access limits blocked the sponsored teams' original plans, I helped them break the work into next steps and send sponsors focused questions.
 - **Demo evaluations:** I evaluated twelve teams I did not mentor, across three demo pods, and checked each team's slides against what its demo showed.
 - **Fair grading:** the instructors and all TAs sat together several times to normalize the individual-contribution grades and the final Demo Day grades.
-- **Forklift:** I gave the instructors regular feedback on Forklift, the course's new platform for teams, notes, and attendance, in its first term.
+- **Forklift:** I enjoyed working with Forklift, the course's new platform that brings projects, teams, notes, and attendance together in one place, and was glad to share my experience as a user with the instructors during its first term.
 
 What the semester taught me: a question teaches more than an answer; students should know what counts before they begin; and how I guide a team depends on its people. The teams that did best with AI tools used them to build a vision of their own, not to choose one.
 
-**Courses I would love to teach:** Data Mining, Machine Learning, Advanced Artificial Intelligence, Network Security, Computer Networks, and Cloud and Distributed Systems. I would also like to build a project-based course in which students collect their own data and defend what it can and cannot support.
+**Courses I would love to teach:** Data Mining, Machine Learning, Advanced Artificial Intelligence, Network Security, and Computer Networks. I would also like to build a project-based course in which students collect their own data and defend what it can and cannot support.
 
 ## 🤝 Service
 
@@ -511,7 +511,7 @@ What the semester taught me: a question teaches more than an answer; students sh
 - **Artifact Evaluation**: ACM SIGMETRICS 2026 (shadow reviewer)
 - **Artifact Evaluation**: IEEE ICPE
 - **Student Volunteer**: PMAPS 2026, Salt Lake City, UT
-- **Seminar Facilitator**: [CS 7934 – Computer Systems Seminar](https://www.eng.utah.edu/csl-sem/), University of Utah (2023–2026), on serverless computing, SmartNICs, network alerts, and firewall management
+- **Seminar Presenter**: [CS 7934 – Computer Systems Seminar](https://www.eng.utah.edu/csl-sem/), University of Utah (2023–2026), on serverless computing, SmartNICs, network alerts, and firewall management
 
 -------------------------------------------------
 ## 🌐 Conferences & Workshops
