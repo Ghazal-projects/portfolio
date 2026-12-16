@@ -446,7 +446,7 @@ The bigger picture is in the [Research Overview](research.md).
 -------------------------------------------------
 ## 📄 Publications
 
-- **Graspic: Grasping the Momentum of Forming SSH Attack Phenotypes Toward Agentic Defense** — accepted, AIDC Workshop, ACSAC 2026
+- **Graspic: Grasping the Momentum of Forming SSH Attack Phenotypes Toward Agentic Defense** — AIDC Workshop, ACSAC 2026
 - **Vertex: Towards Recommender Firewalls Resilient to Post-Detection Evasion** — poster, ACM IMC 2026 · [ACM](https://doi.org/10.1145/3777912.3847602) · [PDF](assets/Vertex_scholar.pdf)
 - **EPIC: When Learners Disagree, Campaigns Speak; Perceiving Structure in Unfolding SSH Episodes** — poster, ACM SIGCOMM 2026
 - **Combo: Proactive Momentum and the Reactive Wall** — ACM NetNeg (Workshop on Negative Results in Networking), SIGCOMM 2026
@@ -516,9 +516,8 @@ What the semester taught me: a question teaches more than an answer; students sh
 -------------------------------------------------
 ## 🌐 Conferences & Workshops
 
-**Upcoming:** ACSAC 2026, Los Angeles, CA, USA
-
 Conferences, workshops, and summits I have **presented/attended** at:
+- **ACSAC 2026** — Los Angeles, CA, USA *(presented Graspic at the AIDC Workshop)*
 - **KubeCon + CloudNativeCon North America 2026** — Salt Lake City, UT, USA
 - **ACM MobiCom 2026** — Austin, TX, USA *(EPIC poster; N2Women Travel Grant)*
 - **ACM IMC 2026** — Germany *(Vertex poster, presented on my behalf)*
