@@ -478,14 +478,29 @@ Published papers are also on [Google Scholar](https://scholar.google.com/citatio
 
 **Teaching Assistant**, CS 4000 – Senior Capstone Design, University of Utah (Fall 2026). Instructors: Prof. H. James de St. Germain, Prof. David Bean, and Prof. Fengjiao Wang.
 
-Before the semester began I read and ranked close to 200 project proposals for a class of 224 seniors. Then ten of those proposals became my teams, and the ideas had faces. I meet each team for thirty minutes every week and bring the questions I ask of my own research: Does the data this project depends on actually exist? What is new here that existing applications do not already offer? What will be real by the next milestone? Some of the projects have outside sponsors, including WebBank and the Huntsman Cancer Institute, which connects the work to a purpose beyond the classroom.
+I was one of five TAs for a class of 224 seniors. Before the semester began, I read and ranked close to 200 project proposals; then ten of them became my teams. I met each team for thirty minutes every week, asking the questions I ask of my own research: Does the data exist, and can you get it? What is new compared with existing apps? What will be real by the next milestone? After every meeting I wrote the team a summary of what they had done and what to focus on next, and a staff note for the instructors.
 
-What these weeks have taught me about teaching:
+**The teams I mentored:**
 
-- **Ask before telling.** A good question leaves the thinking with the team. Some students open up with more questions, and others need fewer of them and more room.
-- **Say what counts before the work starts.** With 224 students and five graders, clear expectations are what make feedback fair.
-- **Judge a project by what it is becoming.** Teams spend most of a semester with nothing finished to show, and an early verdict can end an idea that was about to become good.
-- **Teach the layer above the prototype.** A team can reach a prototype quickly today, so my time goes to what a tool cannot generate: data, novelty, and scope.
+- **Autoswarm**: a traffic simulator that runs 10,000 vehicles in real time for testing self-driving software at scale.
+- **HCI3** *(sponsored, Huntsman Cancer Institute)*: an image-analysis pipeline that helps pathologists identify TLS in tissue images.
+- **HCI2** *(sponsored, Huntsman Cancer Institute)*: a tool for finding and validating research papers by DOI and keyword for a cancer study.
+- **WebBank** *(sponsored)*: loss curves in workflows for users' financial portfolios.
+- **Mica**: a collaborative desktop app that makes texturing 3D assets simpler than tools like Photoshop.
+- **HydroLens**: sensors and a cloud dashboard for monitoring plant and water conditions.
+- **Ice Breakers**: an app that helps people with shared interests find local events and meet in person.
+- **Caravan**: an AI-assisted mobile app for planning group trips.
+- **GameGuide**: an app for coordinating local youth sports.
+- **Map My Trip**: trip planning built around offline access to travel information.
+
+**What I did beyond my own teams:**
+
+- **Sponsor projects:** when data-access limits blocked the sponsored teams' original plans, I helped them break the work into next steps and send sponsors focused questions.
+- **Demo evaluations:** I evaluated twelve teams I did not mentor, across three demo pods, and checked each team's slides against what its demo showed.
+- **Fair grading:** the instructors and all TAs sat together several times to normalize the individual-contribution grades and the final Demo Day grades.
+- **Forklift:** I gave the instructors regular feedback on Forklift, the course's new platform for teams, notes, and attendance, in its first term.
+
+What the semester taught me: a question teaches more than an answer; students should know what counts before they begin; and how I guide a team depends on its people. The teams that did best with AI tools used them to build a vision of their own, not to choose one.
 
 **Courses I would love to teach:** Data Mining, Machine Learning, Advanced Artificial Intelligence, Network Security, Computer Networks, and Cloud and Distributed Systems. I would also like to build a project-based course in which students collect their own data and defend what it can and cannot support.
 
