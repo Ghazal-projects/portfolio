@@ -479,7 +479,7 @@
 I'm a PhD candidate at the [Kahlert School of Computing](https://www.cs.utah.edu/) at the University of Utah (since 2022), where I work with [Prof. Robert Ricci](https://ricci.io) as part of the [Flux Research Group](https://www.flux.utah.edu/). My research is about how computing systems can notice what is forming in their own data early enough to act on it, in a way people can follow. I call this Interpretable Signal-to-Control (O→S→C: observation, signal, control), and I have developed it in serverless computing, data center networking, and network security.
 
 <div style="border-left:4px solid #001f3f;background:#f4f6f9;padding:12px 16px;margin:20px 0 16px;border-radius:0 6px 6px 0;text-align:left;line-height:1.5;">
-  <strong style="color:#001f3f;">On the academic job market, 2026–27</strong><br>
+  <strong style="color:#001f3f;">On the academic job market, 2027</strong><br>
   Seeking tenure-track faculty and postdoctoral positions.
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;">
