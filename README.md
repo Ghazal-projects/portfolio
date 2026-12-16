@@ -2,7 +2,7 @@
   <div id="notifOverlay" style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,31,63,0);transition:background 0.5s ease;z-index:9998;display:none;">
     <div id="notif" style="background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(0,31,63,0.25);color:#111;padding:26px 44px 22px;border-radius:8px;border-top:4px solid #001f3f;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,0.25);width:max-content;max-width:92vw;box-sizing:border-box;position:fixed;top:50%;left:50%;transform:translate(-50%,-44%);opacity:0;transition:opacity 0.5s ease,transform 0.5s ease;margin:0;text-wrap:balance;">
       <span onclick="closeNotif()" style="position:absolute;top:8px;right:14px;font-size:16px;cursor:pointer;color:#666;" aria-label="Close">✕</span>
-      <div style="font-size:20px;font-weight:600;color:#001f3f;margin-bottom:8px;">On the academic job market, 2026–27</div>
+      <div style="font-size:20px;font-weight:600;color:#001f3f;margin-bottom:8px;">On the academic job market, 2027</div>
       <div style="font-size:16px;line-height:1.5;">Seeking tenure-track faculty and postdoctoral positions</div>
       <div style="margin-top:16px;">
         <a href="#research" style="display:inline-block;margin:0 4px;padding:6px 14px;border-radius:5px;background:#001f3f;color:#fff;font-size:14px;font-weight:600;text-decoration:none;">Research</a>
@@ -412,7 +412,7 @@
     header p.view{display:none !important;}
     /* Hide "This project is maintained by ..." (it links to the GitHub profile). */
     footer p:first-child{display:none !important;}
-    @media (min-width:961px){header{max-height:calc(100vh - 60px);overflow-y:auto;}}
+    @media (min-width:961px){header{max-height:calc(100vh - 60px);overflow-y:auto;padding-right:24px;}}
     @media (max-width:960px){#tabNav{flex-direction:row;flex-wrap:wrap;justify-content:center;width:auto;}#tabNav a{width:auto;padding:7px 12px;}#tabNav a:hover{transform:none;}}
   </style>
   <script>
