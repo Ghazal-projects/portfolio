@@ -15,3 +15,5 @@ Two things surprised me along the way. The first is that the signals that matter
 Looking ahead, two questions give my work its direction. One is transfer: if useful signals are shared across domains, a signal layer proven in one should carry to another with a loss that can be measured, so that how early a system can act becomes something we compute, not something we demonstrate case by case. The other is autonomy that knows its own limits: as systems and AI agents take on more decisions, they should judge the quality of their own perception, act while it holds, and hand the decision back when it does not. Two summer internships at the [AMANDA Lab](https://amanda.ece.utah.edu/people/) with [Prof. Massood Tabib-Azar](https://profiles.faculty.utah.edu/u0640514), where I ran machine-learning models on a very small chip inside a wearable biosensor, showed me that this kind of reasoning also has to fit where the decision is made.
 
 What draws me most is pattern: the way structure emerges in data before the event it foreshadows. I find that interesting wherever it appears, and I am open to exploring it in new areas and with collaborators from any field.
+
+...
